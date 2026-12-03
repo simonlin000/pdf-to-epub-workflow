@@ -1,0 +1,40 @@
+{
+  "title_zh": "中文主书名",
+  "subtitle_zh": "中文副标题（没有可留空字符串）",
+  "title_en": "Original English Title",
+  "author_zh": "［美］作者中文译名（Original Name） 著",
+  "author_short": "［美］作者中文译名",
+  "edition": "简体中文精校版",
+  "description": "一两句话简介本书核心内容，将写入电子书元数据。",
+  "cover_image": "cover.png",
+  "image_captions": {
+    "fig_01.png": "图 1-1　配图中文图注说明"
+  },
+  "sections": [
+    {
+      "sec_idx": 0,
+      "slug": "copyright",
+      "kind": "frontmatter",
+      "label": "",
+      "zh_title": "版权声明",
+      "toc_title": "版权声明"
+    },
+    {
+      "sec_idx": 1,
+      "slug": "part_01",
+      "kind": "part",
+      "label": "第一部分",
+      "zh_title": "篇章中文标题",
+      "en_sub": "PART I · ENGLISH SUBTITLE",
+      "toc_title": "第一部分　篇章中文标题"
+    },
+    {
+      "sec_idx": 2,
+      "slug": "ch_01",
+      "kind": "chapter",
+      "label": "第一章",
+      "zh_title": "第一章中文标题",
+      "toc_title": "第一章　第一章中文标题"
+    }
+  ]
+}

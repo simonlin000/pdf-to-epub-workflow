@@ -1,0 +1,289 @@
+@charset "UTF-8";
+
+/* 中文出版级电子书通用样式表 —— 自适应日间、羊皮纸与深色夜间模式 */
+body {
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+  line-height: 1.82;
+  margin: 0;
+  padding: 0 4%;
+  text-align: justify;
+  word-break: break-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
+/* 封面页 */
+body.cover-body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.cover-wrap {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  page-break-inside: avoid;
+}
+.cover-wrap img {
+  max-width: 100%;
+  max-height: 98vh;
+  height: auto;
+  width: auto;
+}
+
+/* 书名扉页 */
+.title-page {
+  text-align: center;
+  padding-top: 16%;
+  padding-bottom: 10%;
+  page-break-after: always;
+}
+.title-page .book-main-title {
+  font-size: 2.1em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  margin: 0 0 0.35em 0;
+  text-indent: 0;
+}
+.title-page .book-sub-title {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 1.12em;
+  letter-spacing: 0.12em;
+  opacity: 0.85;
+  margin: 0 0 0.6em 0;
+  text-indent: 0;
+}
+.title-page .book-en-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.88em;
+  font-style: italic;
+  opacity: 0.68;
+  margin: 0 0 2.6em 0;
+  text-indent: 0;
+}
+.title-page .title-rule {
+  width: 3.5em;
+  border: none;
+  border-top: 1px solid currentColor;
+  opacity: 0.35;
+  margin: 0 auto 2.4em auto;
+}
+.title-page .book-author {
+  font-family: "Kaiti SC", "STKaiti", "Songti SC", serif;
+  font-size: 1.08em;
+  letter-spacing: 0.06em;
+  margin: 0 0 0.5em 0;
+  text-indent: 0;
+}
+
+/* 篇章独立隔页（Part Page） */
+.part-page {
+  text-align: center;
+  padding-top: 24%;
+  padding-bottom: 16%;
+  page-break-before: always;
+  page-break-after: always;
+}
+.part-page .part-label {
+  font-family: "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 0.92em;
+  letter-spacing: 0.28em;
+  opacity: 0.72;
+  margin: 0 0 0.9em 0;
+  text-indent: 0;
+}
+.part-page .part-rule {
+  width: 4em;
+  border: none;
+  border-top: 1.5px solid currentColor;
+  opacity: 0.4;
+  margin: 0 auto 1.3em auto;
+}
+.part-page .part-title {
+  font-size: 2.0em;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  margin: 0 0 0.6em 0;
+  text-indent: 0;
+}
+
+/* 章节页头 */
+.chapter-header {
+  margin: 2.2em 0 2.0em 0;
+  padding-bottom: 1.0em;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.28);
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.chapter-label {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 0.86em;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  opacity: 0.68;
+  margin: 0 0 0.45em 0;
+  text-indent: 0;
+}
+.chapter-title {
+  font-size: 1.62em;
+  font-weight: 700;
+  line-height: 1.38;
+  letter-spacing: 0.03em;
+  margin: 0;
+  text-indent: 0;
+}
+
+/* 章首名人题词（楷体引文块 + 右对齐落款） */
+blockquote.epigraph {
+  margin: 0 0 2.1em 0;
+  padding: 0.75em 1.1em 0.75em 1.25em;
+  border-left: 2.5px solid rgba(128, 128, 128, 0.42);
+  font-family: "Kaiti SC", "STKaiti", "FangSong", "Songti SC", serif;
+  font-size: 0.96em;
+  line-height: 1.75;
+  page-break-inside: avoid;
+}
+blockquote.epigraph p.epigraph-quote {
+  text-indent: 0;
+  margin: 0 0 0.45em 0;
+}
+blockquote.epigraph p.epigraph-author {
+  text-indent: 0;
+  text-align: right;
+  font-size: 0.9em;
+  opacity: 0.78;
+  margin: 0;
+}
+
+/* 章内二级、三级小节标题 */
+h2.sec-title {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  font-size: 1.22em;
+  font-weight: 600;
+  line-height: 1.45;
+  margin: 2.0em 0 0.85em 0;
+  padding-left: 0.55em;
+  border-left: 3px solid currentColor;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+h3.sub-title {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  font-size: 1.06em;
+  font-weight: 600;
+  line-height: 1.45;
+  margin: 1.5em 0 0.65em 0;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* 正文段落：标准首行缩进两汉字 */
+p {
+  text-indent: 2em;
+  margin: 0 0 0.58em 0;
+}
+
+/* 中文强调：告别生硬斜体，改用楷体着重线 */
+em {
+  font-style: normal;
+  font-family: "Kaiti SC", "STKaiti", serif;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+strong {
+  font-weight: 700;
+}
+
+/* 列表与配图 */
+ul.book-ul, ol.book-ol {
+  margin: 0.85em 0 1.05em 0;
+  padding-left: 2.1em;
+}
+ul.book-ul li p, ol.book-ol li p {
+  text-indent: 0;
+  margin: 0 0 0.45em 0;
+}
+figure.book-figure {
+  margin: 1.4em auto;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+figure.book-figure img {
+  max-width: 88%;
+  max-height: 68vh;
+  height: auto;
+  border-radius: 4px;
+}
+figure.book-figure figcaption {
+  font-family: "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 0.82em;
+  opacity: 0.72;
+  margin-top: 0.5em;
+  text-indent: 0;
+}
+
+/* 扉页版本行与版权页 */
+.title-page .book-edition {
+  font-family: "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 0.82em;
+  letter-spacing: 0.14em;
+  opacity: 0.62;
+  margin-top: 4.5em;
+  text-indent: 0;
+}
+.part-page .part-en {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.85em;
+  letter-spacing: 0.16em;
+  opacity: 0.6;
+  text-indent: 0;
+}
+.copyright-page {
+  font-size: 0.88em;
+  line-height: 1.72;
+  padding-top: 8%;
+  opacity: 0.86;
+}
+.copyright-page p {
+  text-indent: 0;
+  margin: 0 0 0.8em 0;
+}
+
+/* 书内目录页 */
+.toc-visual h1 {
+  font-size: 1.55em;
+  letter-spacing: 0.2em;
+  margin: 1.6em 0 1.4em 0;
+  text-indent: 0;
+}
+.toc-visual ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+.toc-visual li.toc-part {
+  font-family: "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-weight: 600;
+  font-size: 1.02em;
+  margin: 1.35em 0 0.45em 0;
+  padding-bottom: 0.2em;
+  border-bottom: 1px dashed rgba(128, 128, 128, 0.3);
+}
+.toc-visual li.toc-chapter {
+  margin: 0.42em 0;
+  padding-left: 1.1em;
+  font-size: 0.95em;
+}
+.toc-visual li.toc-root-chapter {
+  margin: 0.65em 0;
+  font-weight: 600;
+  font-size: 0.96em;
+}
+.toc-visual a {
+  color: inherit;
+  text-decoration: none;
+}
