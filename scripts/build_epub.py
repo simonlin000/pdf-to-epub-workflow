@@ -365,9 +365,19 @@ def main():
 </ncx>
 """
 
+    referenced_imgs = set()
+    if has_cover:
+        referenced_imgs.add(cover_img)
+    for blist in sec_blocks.values():
+        for btype, body in blist:
+            if btype == "image" and body.strip():
+                referenced_imgs.add(body.strip())
     img_files = []
     if os.path.isdir(img_dir):
-        img_files = sorted(fn for fn in os.listdir(img_dir) if fn.lower().endswith((".jpeg", ".jpg", ".png", ".webp", ".gif")))
+        img_files = sorted(
+            fn for fn in os.listdir(img_dir)
+            if fn in referenced_imgs and os.path.isfile(os.path.join(img_dir, fn))
+        )
     for fn in img_files:
         low = fn.lower()
         mtype = "image/png" if low.endswith(".png") else ("image/webp" if low.endswith(".webp") else ("image/gif" if low.endswith(".gif") else "image/jpeg"))
